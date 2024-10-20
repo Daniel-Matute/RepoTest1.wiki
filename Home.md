@@ -62,7 +62,7 @@ git add .
 ![image](https://github.com/user-attachments/assets/db79a2c4-fb07-47c6-acc7-bcd752523b1d)
 Paso 20: Ejecutar el comando
 git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
-![image](https://github.com/user-attachments/assets/3908bc3e-0946-4071-be57-eb83e7e29161)
+![image](https://github.com/user-attachments/assets/cec2f587-57a0-48db-9ce8-ec69b0ef79a7)
 Paso 21:Ejecutar el comando
 git push
 
