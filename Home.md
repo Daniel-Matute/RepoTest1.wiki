@@ -50,7 +50,7 @@ Paso 14:Verificar que el repositorio en su cuenta de github esté actualizado.
 Paso 15: Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 ![image](https://github.com/user-attachments/assets/59e31f5d-8dc3-4bad-a21d-d39af07baf2c)
 Paso 16:En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa
-![image](https://github.com/user-attachments/assets/f057fd8d-cc83-4973-9f7e-687283d2d9b5)
+![image](https://github.com/user-attachments/assets/711c5bdc-3c79-4fff-aa3e-667fc08b1be2)
 Paso 17:Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
 ![image](https://github.com/user-attachments/assets/0202b2b9-5c38-4181-bea8-984d1a808440)
 Paso 18: Ejecutar el comando
