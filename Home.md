@@ -28,6 +28,10 @@ Paso 6:  Ejecutar el comando
 Paso 7:  Ejecutar el comando
 git commit -a -m "primer commit"
 ![image](https://github.com/user-attachments/assets/d4a84f95-d6ce-49c0-b759-7a3b8218f744)
+Paso 8: Ejecutar el comando
+git push
+![image](https://github.com/user-attachments/assets/ed7e5e64-fc79-45d3-a152-3a99500a5aea)
+
 
 
 
