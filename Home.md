@@ -1,10 +1,17 @@
-Welcome to the RepoTest1 wiki!
+Introducción del informe 
 
-introducción del informe 
+Voy a describir paso a paso , cada uno de los procesos de las herramientas que se debe de configurar mi espacio de trabajo como desarrollador tales como: JDK , IDE , GIT y GITHUB
 
-Voy a decribir paso a paso cada uno de los procesos de las herramientas que se debe de configurar mi espacio de trbajo como desarrolador , jdk , ide, git github
+Pasos para usar las herramientas necesarias: Creación del usuario de GitHub 
+![11cbd6ff-74bf-41d4-b40e-8ae10bc1d82d](https://github.com/user-attachments/assets/5a8ad603-d002-4e08-a155-0b756a37bdbc)
+Paso 2 : Descargar el JDK
+![e992de6f-437c-443a-9130-e64b5e61ea6e](https://github.com/user-attachments/assets/81d6a624-66c9-4fa0-8df7-285b8cec4ecb)
+Paso 3 : Descargar el IDE 
+![699f590e-eacc-4e76-a029-62da8c59f9bb](https://github.com/user-attachments/assets/707663f6-f609-45f1-b320-f2adc860f197)
+Paso 4: Descargar el GIT
+![image](https://github.com/user-attachments/assets/36b67c5b-ed2b-4d2d-9cd9-41f4cd4ec3af)
 
-Paso1: Creacion del usuario de github "pegar ventana"
+
 ![Captura de pantalla 2024-10-17 114512](https://github.com/user-attachments/assets/efb05712-b537-4811-bf6a-edca803d7fd3)
 ![Captura de pantalla 2024-10-17 114743](https://github.com/user-attachments/assets/b3b6bc2a-593a-44f4-8640-17d0c4ce5a55)
 ![Captura de pantalla 2024-10-17 123555](https://github.com/user-attachments/assets/6c2e96d0-7509-4a34-8f14-213ccf85e3f7)
