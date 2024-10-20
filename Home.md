@@ -41,10 +41,10 @@ git add .
 ![image](https://github.com/user-attachments/assets/5b1a1745-1744-44b8-a880-2378c860c46e)
 Paso 12:Ejecutar el comando
 git commit -a -m "segundo commit"
-![image](https://github.com/user-attachments/assets/00c0afa2-1e21-437d-88c5-047b45eafec5)
+![image](https://github.com/user-attachments/assets/c288228c-9dbf-4fd6-9d81-12a188a04966)
 Paso 13: Ejecutar el comando
 git push
-![image](https://github.com/user-attachments/assets/d2df5d4e-e426-490e-82cb-4e4579a699fa)
+![image](https://github.com/user-attachments/assets/ff5bfd9a-d232-4bd6-8ebe-2f4b83041a4f)
 Paso 14:Verificar que el repositorio en su cuenta de github esté actualizado.
 ![image](https://github.com/user-attachments/assets/23f6a3e9-3328-4608-b631-9f59f513a98a)
 Paso 15: Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
@@ -59,6 +59,12 @@ Analizar la salida en consola
 ![image](https://github.com/user-attachments/assets/4207990e-f511-4b12-bf49-86533e713c21)
 Paso 19 : Ejecutar el comando
 git add .
+![image](https://github.com/user-attachments/assets/db79a2c4-fb07-47c6-acc7-bcd752523b1d)
+Paso 20: Ejecutar el comando
+git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
+![image](https://github.com/user-attachments/assets/3908bc3e-0946-4071-be57-eb83e7e29161)
+Paso 21:Ejecutar el comando
+git push
 
 
 ![Captura de pantalla 2024-10-17 114512](https://github.com/user-attachments/assets/efb05712-b537-4811-bf6a-edca803d7fd3)
