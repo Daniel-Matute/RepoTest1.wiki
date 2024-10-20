@@ -31,9 +31,12 @@ git commit -a -m "primer commit"
 Paso 8: Ejecutar el comando
 git push
 ![image](https://github.com/user-attachments/assets/ed7e5e64-fc79-45d3-a152-3a99500a5aea)
-
-
-
+Paso 9: Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+![image](https://github.com/user-attachments/assets/0b8cdafc-6db1-472e-b525-af3c59bb6b17)
+Paso 10 : Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
+![image](https://github.com/user-attachments/assets/72723177-8362-4dea-a82f-d4d9ad454ee2)
+Paso 11: Ejecutar el comando
+git add .
 
 
 ![Captura de pantalla 2024-10-17 114512](https://github.com/user-attachments/assets/efb05712-b537-4811-bf6a-edca803d7fd3)
