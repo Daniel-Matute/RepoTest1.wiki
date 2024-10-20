@@ -56,7 +56,7 @@ Paso 17:Regresar al git-bash (verificar que estemos dentro de la carpeta clonada
 Paso 18: Ejecutar el comando
 git status
 Analizar la salida en consola
-![image](https://github.com/user-attachments/assets/4207990e-f511-4b12-bf49-86533e713c21)
+![image](https://github.com/user-attachments/assets/4f2b29bd-e542-4a64-8d6d-fd96f3682e28)
 Paso 19 : Ejecutar el comando
 git add .
 ![image](https://github.com/user-attachments/assets/db79a2c4-fb07-47c6-acc7-bcd752523b1d)
