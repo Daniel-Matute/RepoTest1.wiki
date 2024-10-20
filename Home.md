@@ -19,7 +19,7 @@ Paso 2 : Crear un proyecto con el IDE de programación Netbeans, llamado proyect
 Paso 3:  En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
 ![image](https://github.com/user-attachments/assets/380cadbc-129c-4c91-a509-6edb7a508d64)
 Paso 4: Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
-![image](https://github.com/user-attachments/assets/3d118bdb-b1b4-4ea6-ac7e-4bb27f64dc11)
+![image](https://github.com/user-attachments/assets/371a5dde-a386-4495-a789-d12fed3248ae)
 Paso 5:   Ejecutar el comando ,git status,Analizar la salida en consola
 ![image](https://github.com/user-attachments/assets/2c1293b6-f538-49eb-b326-912a68d2853c)
 Paso 6:  Ejecutar el comando 
