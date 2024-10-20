@@ -31,11 +31,33 @@ git commit -a -m "primer commit"
 Paso 8: Ejecutar el comando
 git push
 ![image](https://github.com/user-attachments/assets/ed7e5e64-fc79-45d3-a152-3a99500a5aea)
+![image](https://github.com/user-attachments/assets/15c9bacd-730c-48e2-b9cf-39404b19fdc5)
 Paso 9: Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
 ![image](https://github.com/user-attachments/assets/0b8cdafc-6db1-472e-b525-af3c59bb6b17)
 Paso 10 : Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
 ![image](https://github.com/user-attachments/assets/72723177-8362-4dea-a82f-d4d9ad454ee2)
 Paso 11: Ejecutar el comando
+git add .
+![image](https://github.com/user-attachments/assets/5b1a1745-1744-44b8-a880-2378c860c46e)
+Paso 12:Ejecutar el comando
+git commit -a -m "segundo commit"
+![image](https://github.com/user-attachments/assets/00c0afa2-1e21-437d-88c5-047b45eafec5)
+Paso 13: Ejecutar el comando
+git push
+![image](https://github.com/user-attachments/assets/d2df5d4e-e426-490e-82cb-4e4579a699fa)
+Paso 14:Verificar que el repositorio en su cuenta de github esté actualizado.
+![image](https://github.com/user-attachments/assets/23f6a3e9-3328-4608-b631-9f59f513a98a)
+Paso 15: Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+![image](https://github.com/user-attachments/assets/59e31f5d-8dc3-4bad-a21d-d39af07baf2c)
+Paso 16:En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa
+![image](https://github.com/user-attachments/assets/f057fd8d-cc83-4973-9f7e-687283d2d9b5)
+Paso 17:Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
+![image](https://github.com/user-attachments/assets/0202b2b9-5c38-4181-bea8-984d1a808440)
+Paso 18: Ejecutar el comando
+git status
+Analizar la salida en consola
+![image](https://github.com/user-attachments/assets/4207990e-f511-4b12-bf49-86533e713c21)
+Paso 19 : Ejecutar el comando
 git add .
 
 
