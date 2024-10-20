@@ -124,5 +124,3 @@ Paso 22: Verificar que el repositorio en su cuenta de github esté actualizado.
 
 ![image](https://github.com/user-attachments/assets/c6bf3471-7bde-4910-a1fb-1ad86765cc2c)
 
-Paso 2: Istalacion de git" mostrar evudencia foto"
-Paso 3: Taller 
