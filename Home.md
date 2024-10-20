@@ -21,7 +21,7 @@ Paso 3:  En la clase Java (.java) creada mediante el proyecto de Netbeans, agreg
 Paso 4: Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
 ![image](https://github.com/user-attachments/assets/371a5dde-a386-4495-a789-d12fed3248ae)
 Paso 5:   Ejecutar el comando ,git status,Analizar la salida en consola
-![image](https://github.com/user-attachments/assets/2c1293b6-f538-49eb-b326-912a68d2853c)
+![image](https://github.com/user-attachments/assets/6e79b23c-6f89-4c76-9bb1-8b1751fca647)
 Paso 6:  Ejecutar el comando 
  git add .
 ![image](https://github.com/user-attachments/assets/e83d8f9c-bcb3-4908-bc02-268fe5bfe5fb)
