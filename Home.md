@@ -13,7 +13,7 @@ Paso 4: Descargar el GIT
 Pasos para completar el taller 
 Paso 1: Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
 ![image](https://github.com/user-attachments/assets/d4315956-1b2c-47b4-8e9a-2ea8b5f56f9f)
-![image](https://github.com/user-attachments/assets/10e9c5a5-f7c9-438e-89d1-80793252b4f6)
+![image](https://github.com/user-attachments/assets/eacd382f-19fa-4873-8be4-d2a0311a9db5)
 Paso 2 : Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 ![image](https://github.com/user-attachments/assets/4e5a03d2-62f5-4f4f-9e29-8a564367197f)
 Paso 3:  En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
@@ -21,6 +21,9 @@ Paso 3:  En la clase Java (.java) creada mediante el proyecto de Netbeans, agreg
 Paso 4: Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
 ![image](https://github.com/user-attachments/assets/3d118bdb-b1b4-4ea6-ac7e-4bb27f64dc11)
 Paso 5:   Ejecutar el comando ,git status,Analizar la salida en consola
+![image](https://github.com/user-attachments/assets/2c1293b6-f538-49eb-b326-912a68d2853c)
+Paso 6:  Ejecutar el comando , git add .
+![image](https://github.com/user-attachments/assets/e83d8f9c-bcb3-4908-bc02-268fe5bfe5fb)
 
 
 
