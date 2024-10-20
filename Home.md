@@ -27,6 +27,8 @@ Paso 6:  Ejecutar el comando
 ![image](https://github.com/user-attachments/assets/e83d8f9c-bcb3-4908-bc02-268fe5bfe5fb)
 Paso 7:  Ejecutar el comando
 git commit -a -m "primer commit"
+![image](https://github.com/user-attachments/assets/d4a84f95-d6ce-49c0-b759-7a3b8218f744)
+
 
 
 
