@@ -22,8 +22,11 @@ Paso 4: Regresar al git-bash (verificar que estemos dentro de la carpeta clonada
 ![image](https://github.com/user-attachments/assets/3d118bdb-b1b4-4ea6-ac7e-4bb27f64dc11)
 Paso 5:   Ejecutar el comando ,git status,Analizar la salida en consola
 ![image](https://github.com/user-attachments/assets/2c1293b6-f538-49eb-b326-912a68d2853c)
-Paso 6:  Ejecutar el comando , git add .
+Paso 6:  Ejecutar el comando 
+ git add .
 ![image](https://github.com/user-attachments/assets/e83d8f9c-bcb3-4908-bc02-268fe5bfe5fb)
+Paso 7:  Ejecutar el comando
+git commit -a -m "primer commit"
 
 
 
