@@ -27,11 +27,11 @@ Paso 6:  Ejecutar el comando
 ![image](https://github.com/user-attachments/assets/e83d8f9c-bcb3-4908-bc02-268fe5bfe5fb)
 Paso 7:  Ejecutar el comando
 git commit -a -m "primer commit"
-![image](https://github.com/user-attachments/assets/d4a84f95-d6ce-49c0-b759-7a3b8218f744)
+![image](https://github.com/user-attachments/assets/7dcee3fa-a970-43c8-ab87-8b98776debe8)
 Paso 8: Ejecutar el comando
 git push
 ![image](https://github.com/user-attachments/assets/ed7e5e64-fc79-45d3-a152-3a99500a5aea)
-![image](https://github.com/user-attachments/assets/15c9bacd-730c-48e2-b9cf-39404b19fdc5)
+![image](https://github.com/user-attachments/assets/a306dcf8-87c6-4490-8e04-7cdfedbac4e0)
 Paso 9: Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
 ![image](https://github.com/user-attachments/assets/57bf9dd9-1037-4670-935b-2e5c4a64f831)
 Paso 10 : Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
@@ -41,12 +41,12 @@ git add .
 ![image](https://github.com/user-attachments/assets/5b1a1745-1744-44b8-a880-2378c860c46e)
 Paso 12:Ejecutar el comando
 git commit -a -m "segundo commit"
-![image](https://github.com/user-attachments/assets/c288228c-9dbf-4fd6-9d81-12a188a04966)
+![image](https://github.com/user-attachments/assets/b7346db0-7dd6-40e7-9b8d-c0ff9f02e0ef)
 Paso 13: Ejecutar el comando
 git push
-![image](https://github.com/user-attachments/assets/ff5bfd9a-d232-4bd6-8ebe-2f4b83041a4f)
+![image](https://github.com/user-attachments/assets/499d6d72-5603-4223-b81d-bed4e0841ee0)
 Paso 14:Verificar que el repositorio en su cuenta de github esté actualizado.
-![image](https://github.com/user-attachments/assets/23f6a3e9-3328-4608-b631-9f59f513a98a)
+![image](https://github.com/user-attachments/assets/6642e238-3381-4e88-8ac3-f91f7c834591)
 Paso 15: Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 ![image](https://github.com/user-attachments/assets/59e31f5d-8dc3-4bad-a21d-d39af07baf2c)
 Paso 16:En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa
